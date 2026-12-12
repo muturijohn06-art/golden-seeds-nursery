@@ -1,0 +1,168 @@
+{
+  "hero": {
+    "title": "Seedling Pricing",
+    "subtitle": "Transparent, fair pricing for every farmer — from smallholder to commercial agribusiness."
+  },
+  "seedlings": [
+    {
+      "id": "s1",
+      "name": "Hass Avocado",
+      "category": "fruit",
+      "pricePerSeedling": 200,
+      "unit": "KES",
+      "notes": "Grafted, certified"
+    },
+    {
+      "id": "s2",
+      "name": "Fuerte Avocado",
+      "category": "fruit",
+      "pricePerSeedling": 200,
+      "unit": "KES",
+      "notes": "Grafted, certified"
+    },
+    {
+      "id": "s3",
+      "name": "Macadamia",
+      "category": "fruit",
+      "pricePerSeedling": 300,
+      "unit": "KES",
+      "notes": "Grafted variety"
+    },
+    {
+      "id": "s4",
+      "name": "Pixie Orange",
+      "category": "fruit",
+      "pricePerSeedling": 200,
+      "unit": "KES",
+      "notes": "Grafted, high yield"
+    },
+    {
+      "id": "s5",
+      "name": "Mango",
+      "category": "fruit",
+      "pricePerSeedling": 200,
+      "unit": "KES",
+      "notes": "Grafted variety"
+    },
+    {
+      "id": "s6",
+      "name": "Apple",
+      "category": "fruit",
+      "pricePerSeedling": 500,
+      "unit": "KES",
+      "notes": "Grafted, certified"
+    },
+    {
+      "id": "s7",
+      "name": "Grape",
+      "category": "fruit",
+      "pricePerSeedling": 300,
+      "unit": "KES",
+      "notes": "Rooted cutting"
+    },
+    {
+      "id": "s8",
+      "name": "Lemon",
+      "category": "fruit",
+      "pricePerSeedling": 200,
+      "unit": "KES",
+      "notes": "Grafted variety"
+    },
+    {
+      "id": "s9",
+      "name": "Pawpaw",
+      "category": "fruit",
+      "pricePerSeedling": 200,
+      "unit": "KES",
+      "notes": "Seedling variety"
+    },
+    {
+      "id": "s10",
+      "name": "Passion Fruit",
+      "category": "fruit",
+      "pricePerSeedling": 200,
+      "unit": "KES",
+      "notes": "Purple variety"
+    },
+    {
+      "id": "s11",
+      "name": "Grafted R11 Coffee",
+      "category": "coffee",
+      "pricePerSeedling": 70,
+      "unit": "KES",
+      "notes": "Ruiru 11, grafted"
+    },
+    {
+      "id": "s12",
+      "name": "Non-Grafted Ruiru 11",
+      "category": "coffee",
+      "pricePerSeedling": 60,
+      "unit": "KES",
+      "notes": "Ruiru 11, seedling"
+    }
+  ],
+  "bulkDiscounts": [
+    {
+      "id": "b1",
+      "minQty": 50,
+      "maxQty": 99,
+      "discountPercent": 5,
+      "label": "50–99 seedlings"
+    },
+    {
+      "id": "b2",
+      "minQty": 100,
+      "maxQty": 499,
+      "discountPercent": 5,
+      "label": "100–499 seedlings"
+    },
+    {
+      "id": "b3",
+      "minQty": 500,
+      "maxQty": 999,
+      "discountPercent": 5,
+      "label": "500–999 seedlings"
+    },
+    {
+      "id": "b4",
+      "minQty": 1000,
+      "maxQty": 99999,
+      "discountPercent": 5,
+      "label": "1,000+ seedlings"
+    }
+  ],
+  "delivery": [
+    {
+      "id": "d1",
+      "zone": "Kiambu County",
+      "fee": "Free",
+      "notes": "Orders of 50+ seedlings"
+    },
+    {
+      "id": "d2",
+      "zone": "Nairobi & Surroundings",
+      "fee": "KES 500–1,500",
+      "notes": "Depending on quantity"
+    },
+    {
+      "id": "d3",
+      "zone": "Central Kenya",
+      "fee": "KES 1,500–3,000",
+      "notes": "Muranga, Nyeri, Kirinyaga"
+    },
+    {
+      "id": "d4",
+      "zone": "Other Counties",
+      "fee": "Negotiable",
+      "notes": "Call us for a quote"
+    }
+  ],
+  "cta": {
+    "title": "Ready to Order?",
+    "subtitle": "Call or WhatsApp us to confirm availability, place your order, and arrange delivery.",
+    "callLabel": "Call Now: +254729598145",
+    "whatsappLabel": "WhatsApp Us",
+    "catalogLabel": "View Full Catalog"
+  },
+  "note": "Prices are subject to change based on season and availability. Contact us to confirm current pricing before placing a large order."
+}

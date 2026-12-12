@@ -1,0 +1,448 @@
+{
+  "pages/home/about": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-49-767f470c.jpg"
+  },
+  "pages/home/coffee-seedlings": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-coffee-seedlings-0a697999.jpg"
+  },
+  "pages/home/fruit-seedlings": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-home-fruit-seedlings-4e9ecd13.jpg"
+  },
+  "pages/home/hero": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-video-19463520.mp4"
+  },
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/126a9883-8217-4426-8464-5b34fef02fb8/session/c7a1b445-66ba-4ac8-942d-64831f20b437/horizontal-transparent-3488db87-7862-41af-95ba-b361d65dbfd6/logo-logo.png",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/126a9883-8217-4426-8464-5b34fef02fb8/session/c7a1b445-66ba-4ac8-942d-64831f20b437/horizontal-transparent-3488db87-7862-41af-95ba-b361d65dbfd6/logo-logo.png"
+  },
+  "logo/favicon": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/126a9883-8217-4426-8464-5b34fef02fb8/session/34b455ea-3d39-428e-82c5-bcdc18234d08/favicon-transparent-650f7de4-97c9-4050-9d60-098c1b2a75bc/logo-logo.png",
+    "darkSurfaceUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/126a9883-8217-4426-8464-5b34fef02fb8/session/34b455ea-3d39-428e-82c5-bcdc18234d08/favicon-transparent-650f7de4-97c9-4050-9d60-098c1b2a75bc/logo-logo.png"
+  },
+  "catalog/nursery-photo-3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-nursery-photo-3-a0c4fff2.jpg"
+  },
+  "catalog/nursery-photo-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-nursery-photo-1-209c0cc1.jpg"
+  },
+  "catalog/nursery-photo-4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-nursery-photo-4-e28fb076.jpg"
+  },
+  "catalog/nursery-photo-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-nursery-photo-2-4da378fa.jpg"
+  },
+  "pages/about/nursery-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-nursery-2-2d70afaf.jpg"
+  },
+  "pages/about/nursery-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-nursery-1-76e7b0f2.jpg"
+  },
+  "pages/about/nursery-3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-nursery-3-9c70162f.jpg"
+  },
+  "pages/about/nursery-4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-nursery-4-8dc19489.jpg"
+  },
+  "catalog/nursery-photo-5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-nursery-photo-5-85e21124.jpg"
+  },
+  "catalog/nursery-photo-6": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-nursery-photo-6-328d42b4.jpg"
+  },
+  "catalog/nursery-photo-7": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-nursery-photo-7-0f2d8be8.jpg"
+  },
+  "catalog/nursery-photo-8": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-nursery-photo-8-f2913350.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-42-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-42-1-054e3ace.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-43": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-43-da3f6f62.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-45": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-45-7b519744.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-47": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-47-d3a0c90d.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-38": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-38-aaad4950.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-38-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-38-1-4b3a46d8.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-39": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-39-c05f9466.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-41": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-41-8719b69c.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-41-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-41-1-d495763b.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-42": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-42-54db3b08.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-49": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-49-767f470c.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-49-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-49-1-f952d2d1.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-50": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-50-fb38644b.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-53": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-53-419db530.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-53-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-53-1-7eeb56f7.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-54": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-54-6b1ffe97.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-56": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-56-1349bfc5.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-56-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-56-1-a3d4f531.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-57": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-57-cfe87afb.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-58": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-58-d974d34f.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-01-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-01-2-ce3a1636.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-02": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-02-8d1f1d36.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-02-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-02-1-dcf1f4d3.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-59": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-59-d33b829b.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-59-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-59-1-91cc982c.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-37-59-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-37-59-2-6614d5ea.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-00": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-00-ee75051a.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-00-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-00-1-ad2a54c8.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-01": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-01-49dd4d1b.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-01-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-01-1-67991690.jpg"
+  },
+  "imported/image-1796810654543": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2299687982"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-08": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-08-c5a4b5b7.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-08-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-08-1-933a8c12.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-09": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-09-bc8fcff7.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-09-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-09-1-53f13e91.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-09-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-09-2-cba7b9bf.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-10": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-10-e1d20dc5.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-06-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-06-2-1062d819.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-07": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-07-aa7637f1.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-07-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-07-1-738ff74c.jpg"
+  },
+  "uploads/hero-whatsapp-image-2026-12-09-at-12-38-07-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/uploads-hero-whatsapp-image-2026-12-09-at-12-38-07-2-b07a5768.jpg"
+  },
+  "catalog/nursery-photo-9": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-nursery-photo-9-78bbadcd.jpg"
+  },
+  "catalog/nursery-photo-10": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-nursery-photo-10-fc22b3ac.jpg"
+  },
+  "catalog/nursery-photo-11": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-nursery-photo-11-5ee2bce4.jpg"
+  },
+  "catalog/nursery-photo-12": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-nursery-photo-12-78e6429e.jpg"
+  },
+  "catalog/gallery-photo-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-1-edd9791e.jpg"
+  },
+  "catalog/gallery-photo-3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-3-7df96291.jpg"
+  },
+  "catalog/gallery-photo-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-2-4b2d499c.jpg"
+  },
+  "catalog/gallery-video": {
+    "mediaType": "video",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-video-19463520.mp4"
+  },
+  "catalog/gallery-photo-4": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-4-bfebdca1.jpg"
+  },
+  "catalog/gallery-photo-5": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-5-d8766cd8.jpg"
+  },
+  "catalog/gallery-photo-6": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-6-db96d184.jpg"
+  },
+  "catalog/gallery-photo-7": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-7-1a0e7f54.jpg"
+  },
+  "catalog/gallery-photo-10": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-10-ac270521.jpg"
+  },
+  "catalog/gallery-photo-11": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-11-7d0df063.jpg"
+  },
+  "catalog/gallery-photo-9": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-9-23987ab3.jpg"
+  },
+  "catalog/gallery-photo-8": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-8-1bb7987b.jpg"
+  },
+  "catalog/gallery-photo-12": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-12-1bb7987b.jpg"
+  },
+  "catalog/gallery-photo-13": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-13-2ff0d690.jpg"
+  },
+  "catalog/gallery-photo-14": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-14-bb5155d3.jpg"
+  },
+  "catalog/gallery-photo-15": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-15-131fa4ce.jpg"
+  },
+  "catalog/gallery-photo-16": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-16-a005f65e.jpg"
+  },
+  "pages/about/staff-1": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-staff-1-380e2f65.jpg"
+  },
+  "catalog/gallery-photo-17": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-17-c5a75cd5.jpg"
+  },
+  "pages/about/staff-2": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-staff-2-29ec68d8.jpg"
+  },
+  "pages/about/staff-3": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/pages-about-staff-3-95a47764.jpg"
+  },
+  "catalog/gallery-photo-19": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-19-c4727da8.jpg"
+  },
+  "catalog/gallery-photo-18": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-18-52378d85.jpg"
+  },
+  "catalog/gallery-photo-20": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-20-278c51c1.jpg"
+  },
+  "catalog/apple-fruit": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-apple-fruit-c720deae.jpg"
+  },
+  "catalog/gallery-photo-23": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-23-d66d3113.jpg"
+  },
+  "catalog/gallery-photo-22": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-22-6c9a283a.jpg"
+  },
+  "catalog/gallery-photo-24": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-24-584a92a5.jpg"
+  },
+  "catalog/gallery-photo-21": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-21-79e10438.jpg"
+  },
+  "catalog/gallery-photo-25": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-25-22d81cde.jpg"
+  },
+  "catalog/gallery-photo-26": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-26-ddc75548.jpg"
+  },
+  "catalog/gallery-photo-28": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-28-597bf885.jpg"
+  },
+  "catalog/gallery-photo-29": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-29-5feba24a.jpg"
+  },
+  "catalog/gallery-photo-27": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-27-bab1443f.jpg"
+  },
+  "catalog/gallery-photo-30": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-30-380e2f65.jpg"
+  },
+  "catalog/gallery-photo-33": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-33-bb5155d3.jpg"
+  },
+  "catalog/gallery-photo-34": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-34-2ff0d690.jpg"
+  },
+  "catalog/gallery-photo-32": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-32-131fa4ce.jpg"
+  },
+  "catalog/gallery-photo-31": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-31-a005f65e.jpg"
+  },
+  "catalog/gallery-photo-35": {
+    "mediaType": "image",
+    "currentUrl": "/airo-assets/uploads/catalog-gallery-photo-35-ac270521.jpg"
+  },
+  "imported/image-1796902724513": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2214138353"
+  },
+  "catalog/mango-tree": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1432601209"
+  },
+  "catalog/grape-tree": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/178758789"
+  },
+  "catalog/passion-fruit-tree": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1163493168"
+  },
+  "catalog/lemon-tree": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2270223812"
+  },
+  "catalog/macadamia-tree": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1140421729"
+  },
+  "catalog/orange-tree": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1452356659"
+  },
+  "catalog/pawpaw-tree": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2276558076"
+  }
+}

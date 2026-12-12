@@ -1,0 +1,28 @@
+{
+  "hero": {
+    "eyebrow": "Contact & Quote",
+    "heading": "Let's Talk Seedlings",
+    "subheading": "Call, WhatsApp, or fill in the form below. We'll get back to you with pricing and availability — usually the same day."
+  },
+  "details": {
+    "phone": "+254 729 598 145",
+    "phoneHref": "tel:+254729598145",
+    "whatsapp": "Chat on WhatsApp",
+    "whatsappHref": "https://wa.me/254729598145",
+    "email": "goldenseedsnursery@gmail.com",
+    "emailHref": "mailto:goldenseedsnursery@gmail.com",
+    "location": "P.C.E.A Kibichoi Primary School, Kiambu County, Kenya",
+    "hours": "Mon – Sat, 7 AM – 6 PM"
+  },
+  "form": {
+    "heading": "Send an Inquiry or Quote Request",
+    "subheading": "Tell us what you need and we'll respond with current pricing and stock.",
+    "namePlaceholder": "e.g. John Kamau",
+    "phonePlaceholder": "e.g. 0712 345 678",
+    "emailPlaceholder": "e.g. john@email.com",
+    "messagePlaceholder": "Tell us which seedlings you need, how many, your location, and any questions...",
+    "bulkNote": "For bulk orders of 50+ seedlings, mention your quantity and we'll include bulk discount pricing.",
+    "submitLabel": "Send Inquiry",
+    "successMessage": "Thank you! We'll get back to you shortly with pricing and availability."
+  }
+}

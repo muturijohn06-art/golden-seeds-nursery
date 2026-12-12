@@ -1,0 +1,96 @@
+{
+  "hero": {
+    "eyebrow": "About Us",
+    "heading": "Rooted in Quality. Grown for Kenya's Farmers.",
+    "subheading": "Since 2015, Golden Seeds Nursery has been propagating premium seedlings — because every farmer deserves a strong start."
+  },
+  "story": {
+    "heading": "How It Started",
+    "paragraphs": [
+      "Golden Seeds Nursery was founded in 2015 by Stanley Mburu and David Nyangi , who spent years watching smallholder farmers invest their savings in seedlings that fruited late, yielded poorly, or succumbed to disease. They  knew the problem wasn't the farmers — it was the seedlings.",
+      "Starting  at Kibichoi, both Stanley and David built a nursery around one principle: propagate everything in-house, to a standard you can stand behind. Today, Golden Seeds supplies individual farmers, cooperatives, schools, and NGOs across Kenya with  fruit seedlings, fruit trees seedling  and coffee seedlings that are hardened, healthy, and ready for the field"
+    ],
+    "pullQuote": "Every seedling we release has been hardened, and inspected — because a farmer's livelihood depends on it."
+  },
+  "whyGrafted": {
+    "heading": "Why Our Seedlings Perform Better",
+    "subheading": "We use proven propagation techniques that take 3–4 months of careful work — because the results for farmers are undeniable.",
+    "points": [
+      {
+        "id": "point-1",
+        "title": "Earlier fruiting",
+        "description": "Grafted trees fruit 2–3 years sooner than seedling-grown trees, so farmers see returns faster."
+      },
+      {
+        "id": "point-2",
+        "title": "Disease resistance",
+        "description": "Rootstock is selected for resistance to soil-borne diseases and pests — critical for long-term farm health."
+      },
+      {
+        "id": "point-3",
+        "title": "Consistent quality",
+        "description": "Grafted seedlings reproduce the exact traits of the parent tree — predictable fruit size, taste, and yield."
+      },
+      {
+        "id": "point-4",
+        "title": "Longer productive life",
+        "description": "A well-grafted tree on vigorous rootstock outlasts and outproduces seedling-grown alternatives by years."
+      }
+    ]
+  },
+  "stats": [
+    {
+      "id": "stat-1",
+      "value": "2015",
+      "label": "Year founded"
+    },
+    {
+      "id": "stat-2",
+      "value": "2 acres",
+      "label": "Nursery size"
+    },
+    {
+      "id": "stat-3",
+      "value": "12+",
+      "label": "Seedling varieties"
+    },
+    {
+      "id": "stat-4",
+      "value": "4",
+      "label": "Full-time staff"
+    }
+  ],
+  "whoWeSupply": {
+    "heading": "Who We Supply",
+    "subheading": "From a single farmer planting their first avocado tree to an  Commercial agribusinesses— we supply them all.",
+    "customers": [
+      {
+        "id": "cust-1",
+        "label": "Individual farmers"
+      },
+      {
+        "id": "cust-2",
+        "label": "Farming cooperatives"
+      },
+      {
+        "id": "cust-3",
+        "label": "Schools & institutions"
+      },
+      {
+        "id": "cust-4",
+        "label": "NGOs & development programmes"
+      },
+      {
+        "id": "cust-5",
+        "label": "Commercial agribusinesses"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Order?",
+    "subheading": "Call or WhatsApp us for current pricing, availability, and bulk arrangements.",
+    "callLabel": "Call: +254729598145",
+    "whatsappLabel": "WhatsApp Us",
+    "catalogLabel": "View Seedlings Catalog"
+  }
+}

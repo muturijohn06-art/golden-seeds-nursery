@@ -1,0 +1,172 @@
+{
+  "hero": {
+    "eyebrow": "Seedlings Catalog",
+    "heading": "Premium Seedlings, Grown Right",
+    "subheading": "Every seedling is carefully propagated, hardened, and ready for the field. Browse our full range below or call us for bulk pricing."
+  },
+  "fruitSection": {
+    "heading": "Fruit Seedlings",
+    "subheading": "Grafted for high yield, disease resistance, and early fruiting. Ideal for smallholder and commercial farms.",
+    "items": [
+      {
+        "id": "fruit-1",
+        "name": "Hass Avocado",
+        "type": "Grafted",
+        "description": "Kenya's most popular export variety. Grafted for early fruiting (2–3 years), high oil content, and excellent shelf life. Suitable for medium to high altitude areas.",
+        "highlights": [
+          "Early fruiting",
+          "High oil content",
+          "Export grade"
+        ],
+        "available": true
+      },
+      {
+        "id": "fruit-2",
+        "name": "Fuerte Avocado",
+        "type": "Grafted",
+        "description": "A classic dual-purpose variety with smooth, pear-shaped fruit. Grafted for consistent yields and good disease tolerance. Thrives in highland areas.",
+        "highlights": [
+          "Dual purpose",
+          "Consistent yields",
+          "Highland suitable"
+        ],
+        "available": true
+      },
+      {
+        "id": "fruit-3",
+        "name": "Macadamia",
+        "type": "Grafted",
+        "description": "High-value nut crop with strong export demand. Grafted seedlings produce earlier and more uniformly than seedling-grown trees. Long-term investment crop.",
+        "highlights": [
+          "High export value",
+          "Long-term crop",
+          "Uniform production"
+        ],
+        "available": true
+      },
+      {
+        "id": "fruit-4",
+        "name": "Orange",
+        "type": "Grafted",
+        "description": "Grafted Washington Navel and Valencia varieties. Sweet, juicy fruit with excellent market demand. Suitable for low to mid-altitude farms.",
+        "highlights": [
+          "High market demand",
+          "Sweet variety",
+          "Low-mid altitude"
+        ],
+        "available": true
+      },
+      {
+        "id": "fruit-5",
+        "name": "Mango",
+        "type": "Grafted",
+        "description": "Apple and Tommy Atkins varieties. Grafted for early bearing and improved fruit quality. Drought-tolerant once established.",
+        "highlights": [
+          "Drought tolerant",
+          "Early bearing",
+          "Quality fruit"
+        ],
+        "available": true
+      },
+      {
+        "id": "fruit-6",
+        "name": "Apple",
+        "type": "Grafted",
+        "description": "Anna and Dorsett Golden varieties suited to Kenya's highland conditions. Grafted for reliable cropping and improved fruit size.",
+        "highlights": [
+          "Highland variety",
+          "Reliable cropping",
+          "Improved fruit size"
+        ],
+        "available": true
+      },
+      {
+        "id": "fruit-7",
+        "name": "Grape",
+        "type": "Grafted",
+        "description": "Table and wine grape varieties. Grafted for vigour and disease resistance. Suitable for trellised cultivation in warm, dry areas.",
+        "highlights": [
+          "Table & wine varieties",
+          "Disease resistant",
+          "Warm dry areas"
+        ],
+        "available": true
+      },
+      {
+        "id": "fruit-8",
+        "name": "Lemon",
+        "type": "Grafted",
+        "description": "Lisbon and Eureka varieties. Grafted for year-round fruiting and strong market demand. Compact trees suitable for small farms.",
+        "highlights": [
+          "Year-round fruiting",
+          "Compact tree",
+          "Strong demand"
+        ],
+        "available": true
+      },
+      {
+        "id": "fruit-9",
+        "name": "Pawpaw",
+        "type": "Grafted",
+        "description": "Solo and Red Lady varieties. Fast-growing with fruit in as little as 9–12 months. High local and export market demand.",
+        "highlights": [
+          "Fast fruiting",
+          "9–12 months",
+          "High demand"
+        ],
+        "available": true
+      },
+      {
+        "id": "fruit-10",
+        "name": "Passion Fruit",
+        "type": "Grafted",
+        "description": "Purple and yellow varieties. Grafted for improved disease resistance and higher juice content. Popular for both fresh market and processing.",
+        "highlights": [
+          "Disease resistant",
+          "High juice content",
+          "Dual market"
+        ],
+        "available": true
+      }
+    ]
+  },
+  "coffeeSection": {
+    "heading": "Coffee Seedlings",
+    "subheading": "Kenya's most productive coffee varieties — grafted and non-grafted options for every farm type.",
+    "items": [
+      {
+        "id": "coffee-1",
+        "name": "Grafted Ruiru 11 (R11)",
+        "type": "Grafted",
+        "description": "The gold standard for Kenyan coffee farming. Grafted onto vigorous rootstock for superior disease resistance (CBD and leaf rust), higher yields, and longer productive life. Recommended for all serious coffee farmers.",
+        "highlights": [
+          "CBD resistant",
+          "Leaf rust resistant",
+          "Higher yields",
+          "Longer productive life"
+        ],
+        "available": true
+      },
+      {
+        "id": "coffee-2",
+        "name": "Non-Grafted Ruiru 11",
+        "type": "Non-Grafted",
+        "description": "The original Ruiru 11 variety — compact, high-yielding, and well-adapted to Kenya's coffee zones. A cost-effective option for farmers looking to establish or expand their coffee acreage.",
+        "highlights": [
+          "Compact growth",
+          "High yielding",
+          "Cost effective",
+          "Kenya adapted"
+        ],
+        "available": true
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Order?",
+    "subheading": "Contact us for current pricing, availability, and bulk order arrangements. We supply individual farmers and large-scale agribusiness buyers.",
+    "callLabel": "Call: +254729598145",
+    "whatsappLabel": "WhatsApp Us",
+    "inquiryLabel": "Send an Inquiry"
+  }
+}

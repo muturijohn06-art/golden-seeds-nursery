@@ -1,0 +1,62 @@
+{
+  "hero": {
+    "eyebrow": "Golden Seeds Nursery",
+    "heading": "Grow More.",
+    "headingAccent": "Harvest Better.",
+    "subheading": "Premium fruit and coffee seedlings for maximum yield — supplied direct from our nursery to your farm.",
+    "ctaCall": "Call Now: +254729598145",
+    "ctaWhatsapp": "WhatsApp Us"
+  },
+  "catalog": {
+    "eyebrow": "Our Seedlings",
+    "heading": "Certified Seedlings for Every Farm",
+    "subheading": "Carefully propagated and hardened for Kenya's growing conditions.",
+    "fruitCard": {
+      "title": "Fruit Seedlings",
+      "description": "High yield and disease resistant. Choose from 10 premium varieties.",
+      "varieties": [
+        "Hass Avocado",
+        "Fuerte Avocado",
+        "Macadamia",
+        "Orange",
+        "Mango",
+        "Apple",
+        "Grape",
+        "Lemon",
+        "Pawpaw",
+        "Passion Fruit"
+      ],
+      "cta": "View Full Catalog"
+    },
+    "coffeeCard": {
+      "title": "Coffee Seedlings",
+      "description": "R11 and Ruiru 11 — Kenya's most productive coffee varieties.",
+      "varieties": [
+        "R11 Coffee",
+        "Ruiru 11 Coffee"
+      ],
+      "cta": "View Full Catalog"
+    }
+  },
+  "about": {
+    "eyebrow": "About Golden Seeds",
+    "heading": "Rooted in Quality. Built for Farmers.",
+    "body": "At Golden Seeds Nursery, we propagate certified seedlings using proven techniques that maximize survival rates and farm productivity. Located in Kiambu County, Kenya, we supply individual farmers and large-scale agribusiness buyers across East Africa.",
+    "body2": "Every seedling leaves our nursery hardened, healthy, and ready to thrive in the field. We specialize in bulk farm supply — contact us for volume pricing and delivery arrangements.",
+    "pullQuote": "\"Our  seedlings give farmers a head start — stronger roots, earlier fruiting, and yields that make the investment worthwhile.\"",
+    "stat1Label": "Seedling Varieties",
+    "stat1Value": "12+",
+    "stat2Label": "Fruit & Coffee Types",
+    "stat2Value": "2",
+    "stat3Label": "Bulk Supply",
+    "stat3Value": "Yes"
+  },
+  "contact": {
+    "eyebrow": "Get in Touch",
+    "heading": "Request a Quote or Inquiry",
+    "subheading": "Tell us what you need and we'll get back to you with pricing and availability.",
+    "phone": "+254729598145",
+    "location": "Golden Seeds Nursery, Kiambu County, Kenya",
+    "whatsappLabel": "Chat on WhatsApp"
+  }
+}
